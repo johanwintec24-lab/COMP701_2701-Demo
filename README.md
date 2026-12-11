@@ -7,7 +7,7 @@
 | **Date & Time** | [YYYY-MM-DD HH:MM UTC/NZST] |
 | **Author / Student Name** | [Full Student Name] |
 | **Student ID** | [Institutional ID Number] |
-| **Course Code & Title** | COMP701 / NET701: Networking with NetDevOps & AIOps |
+| **Course Code & Title** | COMP701: Networking with NetDevOps & AIOps |
 | **Assessment Component** | Assessment 1 - Milestone #[1 / 2 / 3 / 4] |
 | **Target Enterprise Domain** | [Campus LAN / WAN Edge / Datacentre CLOS] |
 | **Primary Platform(s)** | [Cisco Packet Tracer / ContainerLab / EVE-NG / AWS] |
